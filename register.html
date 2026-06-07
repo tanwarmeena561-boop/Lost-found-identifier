@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Lost & Found</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background: url('purple image.jpg') no-repeat center center fixed;
+            background-size: cover;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            width: 95%;
+            max-width: 320px; /* Box size halka sa aur chota kiya */
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            color: white;
+        }
+
+        .form-label {
+            font-size: 0.8rem;
+            margin-bottom: 2px;
+        }
+
+        .form-control, .form-select {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+            font-size: 0.85rem;
+            padding: 6px 10px;
+        }
+
+        .form-control:focus, .form-select:focus {
+            background: rgba(255, 255, 255, 0.25);
+            color: white;
+            box-shadow: none;
+            outline: none;
+        }
+
+        option { color: black; }
+
+        .btn-register {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            border: none;
+            padding: 8px;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        .login-link {
+            color: #00d2ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+<a href="index.html" style="position: absolute; top: 20px; left: 20px; color: white; font-size: 24px; text-decoration: none; z-index: 10;">
+    <i class="fas fa-arrow-left"></i>
+ </a>
+    <div style="height: 80px;"></div>
+    <div class="glass-card mx-auto">
+    <h4 class="text-center mb-1">Create Account</h4>
+    <p class="text-center mb-3" style="font-size: 0.75rem; opacity: 0.9;">
+        Join our community to report lost or found items.
+    </p>
+    
+    <form action="register_process.php" method="POST">
+        <div class="mb-2">
+            <label class="form-label">Full Name</label>
+            <input type="text" name="fullname" class="form-control" placeholder="Enter name" required>
+        </div>
+
+        <div class="mb-2">
+            <label class="form-label">Username</label>
+            <input type="text" name="username" class="form-control" placeholder="Create username" required>
+        </div>
+
+        <div class="mb-2">
+            <label class="form-label">Email Address</label>
+            <input type="email" name="email" class="form-control" placeholder="Enter email" required>
+        </div>
+
+        <div class="mb-2">
+            <label class="form-label">Identify Your Role</label>
+            <select name="role" class="form-select" required>
+                <option value="" disabled selected>Choose an option</option>
+                <option value="lost">Lost Item Owner</option>
+                <option value="found">Found Item Finder</option>
+            </select>
+        </div>
+
+        <div class="mb-2">
+            <label class="form-label">Password</label>
+            <input type="password" name="password" class="form-control" placeholder="Enter password" required>
+        </div>
+
+        <div class="d-grid">
+            <button type="submit" name="register_now" class="btn btn-primary btn-register">Register Now</button>
+        </div>
+
+        <p class="text-center mt-3 mb-0" style="font-size: 0.8rem;">
+            Already have an account? <a href="login.html" class="login-link fw-bold">Login</a>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>

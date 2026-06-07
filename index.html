@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found AI Identifier</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: url('purple image.jpg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            overflow-y: auto;
+            position: relative;
+        }
+
+
+        .navbar {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 12px 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+
+        .navbar-nav-left {
+            margin-left: 40px; 
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 0 10px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .nav-link:hover {
+            opacity: 1;
+        }
+
+
+        .btn-nav {
+            border: 1px solid white;
+            color: white;
+            padding: 5px 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            margin-left: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-nav:hover {
+            background: white;
+            color: black;
+        }
+
+        /* Main Hero Card */
+        .hero-container {
+            height: calc(100vh - 70px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 45px;
+            max-width: 750px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .hero-text {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+
+        .btn-action {
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin: 10px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn-lost { background: #ff4b2b; color: white; }
+        .btn-found { background: #00b09b; color: white; }
+        
+        .btn-action:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        
+        .feature-box {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 25px;
+        }
+
+        .feature-item {
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .feature-item span {
+            color: #00d2ff;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand" href="index.html">AI IDENTIFIER</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+     <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav navbar-nav-left">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html">Report Items</a></li>
+                <li class="nav-item"><a class="nav-link" href="claim.html">Claim History</a></li>
+                <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="ms-auto d-flex">
+                <a href="login.html" class="btn-nav">Login</a>
+                <a href="register.html" class="btn-nav">Register</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="hero-container">
+    <div class="glass-card">
+        <h1 class="hero-title">LOST & FOUND OBJECT IDENTIFIER</h1>
+        <p class="hero-text">Smart AI-powered system to reconnect people with their lost belongings using advanced image matching technology.</p>
+        
+        <div class="mb-2">
+            <a href="login.html" class="btn btn-danger">I Lost Something</a>
+            <a href="login.html" class="btn btn-primary custom-btn-primary">I Found Something</a>
+        </div>
+
+        
+        <div class="feature-box">
+            <div class="feature-item"><span>🔍</span> AI Image Matching</div>
+            <div class="feature-item"><span>⚡</span> Real-time Alerts</div>
+            <div class="feature-item"><span>🛡️</span> Secure Verification</div>
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    
+    <div class="project-info-card text-white shadow-lg mx-auto text-center">
+        <h2 class="fw-bold text-warning mb-4">About Lost & Found Object Identifier</h2>
+        <p class="lead opacity-90 px-md-4">
+            The <strong>Lost & Found Object Identifier</strong> is an intelligent system designed to streamline the recovery of misplaced items. 
+            By utilizing advanced Image Recognition and AI matching, the platform allows users to instantly identify found objects and 
+            match them with reports in the database. Our goal is to create a seamless, automated bridge between finders and owners 
+            using high-accuracy computer vision technology.
+        </p>
+    </div>
+
+    <div class="mt-5 pt-4">
+        <h2 class="text-center fw-bold text-white mb-5">How the System Works</h2>
+        <div class="row g-4 text-white text-center">
+            <div class="col-md-4">
+                <div class="step-card h-100 shadow">
+                    <i class="fas fa-camera-retro fa-3x text-info mb-3"></i>
+                    <h4 class="text-warning">Image Analysis</h4>
+                    <p class="small opacity-75">The system analyzes the uploaded visual data to detect and identify the specific characteristics of the object.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="step-card h-100 shadow">
+                    <i class="fas fa-microchip fa-3x text-info mb-3"></i>
+                    <h4 class="text-warning">AI Processing</h4>
+                    <p class="small opacity-75">Our AI model processes the features to categorize the object and search for high-probability matches in the database.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="step-card h-100 shadow">
+                    <i class="fas fa-handshake fa-3x text-info mb-3"></i>
+                    <h4 class="text-warning">Successful Recovery</h4>
+                    <p class="small opacity-75">Once a match is identified, the system facilitates a secure connection to return the object to its rightful owner.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="py-5 mt-5 border-top border-secondary bg-dark text-center">
+    <div class="container">
+        <h4 class="text-warning fw-bold mb-2">LOST & FOUND OBJECT IDENTIFIER</h4>
+        <p class="text-white-50 small mb-0">Smart Solution for Object Recovery</p>
+        <div class="mt-3">
+            <small class="text-muted">© 2026 Academic Research Project | Computer Science Engineering</small>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

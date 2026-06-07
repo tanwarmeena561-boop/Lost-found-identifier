@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Lost Item</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('blue image.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0;
+        }
+        .simple-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 35px;
+            width: 95%;
+            max-width: 450px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+        .form-control {
+            background: rgba(0,0,0,0.4);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white; border-radius: 12px; padding: 12px; margin-bottom: 15px;
+        }
+        .form-control:focus {
+            background: rgba(0,0,0,0.5); color: white; border-color: #ffc107; box-shadow: none;
+        }
+    </style>
+</head>
+<body>
+
+<div style="position: fixed; top: 25px; left: 25px; z-index: 10000 !important;">
+    <a href="choice.html" style="text-decoration: none !important; display: flex; align-items: center;">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </a>
+</div>
+
+<div class="simple-card shadow-lg">
+    <h3 class="text-warning fw-bold mb-1">Report Lost Item</h3>
+    <p class="text-white-50 small mb-4">Fill details to match with Found Items</p>
+    
+    <form action="submit_lost.php" method="POST">
+        <div class="text-start">
+            <label class="small mb-1 ms-1 opacity-75">What did you lose?</label>
+            <input type="text" name="item_name" class="form-control" name="item_name" placeholder="e.g. Blue Dell Laptop" required>
+        </div>
+
+        <div class="text-start">
+            <label class="small mb-1 ms-1 opacity-75">Last Seen Location</label>
+            <input type="text" name="location" class="form-control" name="location" list="locations" placeholder="Where did you last have it?">
+            <datalist id="locations">
+                <option value="Main Canteen"><option value="Library"><option value="Sports Complex">
+            </datalist>
+        </div>
+
+        <div class="text-start mb-3">
+            <label class="small mb-1 ms-1 opacity-75">Your Contact Number</label>
+            <input type="tel" name="contact_number" class="form-control" name="contact" placeholder="For owner verification" required>
+        </div>
+
+        <div class="d-grid gap-2">
+            <button type="submit" class="btn btn-warning fw-bold py-3 text-dark shadow">POST LOSS REPORT</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

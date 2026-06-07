@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selection - Lost & Found</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('purple image.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Top Simple Back Arrow */
+        .top-nav {
+            position: absolute;
+            top: 20px;
+            left: 30px;
+        }
+        
+        .back-arrow {
+            color: white;
+            font-size: 30px;
+            text-decoration: none;
+            opacity: 0.7;
+            transition: 0.3s;
+        }
+        
+        .back-arrow:hover { opacity: 1; transform: scale(1.1); }
+
+        h2 {
+            color: white;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 600;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* Container for separate boxes */
+        .options-container {
+            display: flex;
+            gap: 40px; /* Dono boxes ke beech ki doori */
+        }
+
+        /* Individual Designer Card */
+        .choice-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            padding: 40px;
+            width: 250px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.4s ease;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .choice-card i {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .choice-card span {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Lost Card Design */
+        .card-lost:hover {
+            background: rgba(255, 75, 43, 0.2);
+            border-color: #ff4b2b;
+            box-shadow: 0 0 30px rgba(255, 75, 43, 0.5);
+            transform: translateY(-15px);
+        }
+        .card-lost i { color: #ff4b2b; }
+
+        /* Found Card Design */
+        .card-found:hover {
+            background: rgba(0, 210, 255, 0.2);
+            border-color: #00d2ff;
+            box-shadow: 0 0 30px rgba(0, 210, 255, 0.5);
+            transform: translateY(-15px);
+        }
+        .card-found i { color: #00d2ff; }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-nav">
+        <a href="login.html" class="back-arrow">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+    </div>
+
+    <h2>Object Identifier System</h2>
+
+    <div class="options-container">
+        <a href="lost_item.html" class="choice-card card-lost">
+            <i class="fas fa-search-location"></i>
+            <span>I Lost Something</span>
+        </a>
+
+        <a href="found_item.html" class="choice-card card-found">
+            <i class="fas fa-hand-holding-heart"></i>
+            <span>I Found Something</span>
+        </a>
+    </div>
+
+</body>
+</html>
